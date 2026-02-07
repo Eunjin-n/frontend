@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>reviews-create</title>
+    <link href="../../../css/mypage/reviews/reviews-create.css" rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="main">
+        <div class="header">
+            <svg class="chevron w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+                xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="none" viewBox="0 0 24 24">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="m14 8-4 4 4 4" />
+            </svg>
+            <h2 class="header-title">리뷰 쓰기</h2>
+        </div>
+
+        <div class="content">
+            <div class="product-container">
+                <div class="product-info">
+                    <div class="product-img"></div>
+                    <div class="product-name">[공구] 두루마리 휴지 30롤</div>
+                </div>
+            </div>
+
+            <div class="rating-container">
+                <div class="rating-text">상품에 만족하셨나요?</div>
+                <div class="stars" id="starRating">
+                    <div class="star" data-rating="1">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+                        </svg>
+                    </div>
+                    <div class="star" data-rating="2">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+                        </svg>
+                    </div>
+                    <div class="star" data-rating="3">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+                        </svg>
+                    </div>
+                    <div class="star" data-rating="4">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+                        </svg>
+                    </div>
+                    <div class="star" data-rating="5">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review Container -->
+            <div class="review-container">
+                <div class="review-header">
+                    <div class="review-title">리뷰 작성</div>
+                    <div class="char-count"><span id="charCount">0</span>/500</div>
+                </div>
+
+                <!-- Photo Container -->
+                <div class="photo-container">
+                    <div class="uploade-box">
+                        <input type="file" id="photo-upload" accept="image/*" multiple>
+                        <label for="photo-upload" class="upload-label">
+                            <div class="photo-icon">
+                                <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none"
+                                    viewBox="0 0 24 24">
+                                    <path stroke="currentColor" stroke-linejoin="round" stroke-width="2"
+                                        d="M4 18V8a1 1 0 0 1 1-1h1.5l1.707-1.707A1 1 0 0 1 8.914 5h6.172a1 1 0 0 1 .707.293L17.5 7H19a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1Z" />
+                                    <path stroke="currentColor" stroke-linejoin="round" stroke-width="2"
+                                        d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                                </svg>
+
+                            </div>
+                        </label>
+                    </div>
+                </div>
+                <textarea class="review-textarea" id="reviewText"
+                    placeholder="상품에 대한 솔직한 리뷰를 작성해 주세요. (최소 20자 이상)"></textarea>
+
+            </div>
+
+            <div class="for-hr">
+
+            </div>
+
+            <!-- Submit Button -->
+            <div class="submit-container">
+                <button class="submit-btn">작성 완료</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        document.querySelector(".submit-btn")?.addEventListener('click', () => {
+            window.location.href = './list.html';
+        });
+    </script>
+</body>
+
+</html>
